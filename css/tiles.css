@@ -156,42 +156,47 @@
   color: var(--on-surface-variant);
 }
 
-.empty-message .empty-icon {
-  font-size: 5rem;
-  opacity: 0.5;
+.empty-blob {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 12px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.35s var(--spring);
+}
+
+.empty-blob:hover .blob-shape {
+  transform: rotate(9deg);
+}
+
+.empty-blob:active {
+  transform: scale(0.94);
+}
+
+.blob-shape {
+  fill: var(--hero);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.35s var(--spring);
+}
+
+.blob-plus {
+  stroke: var(--cta);
+  stroke-width: 7;
+  stroke-linecap: round;
 }
 
 .empty-message .empty-title {
-  font-size: 1rem;
-  font-weight: 500;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--on-surface);
 }
 
 .empty-message .empty-sub {
-  font-size: 0.85rem;
-  opacity: 0.75;
-}
-
-.empty-upload-btn {
-  margin-top: 8px;
-  padding: 0.85rem 1.4rem;
-  min-height: 48px;
-  border-radius: 999px;
-  border: none;
-  background: var(--primary-container);
-  color: var(--on-primary-container);
-  font-size: 0.95rem;
-  cursor: pointer;
-  transition:
-    transform 0.35s var(--spring),
-    filter 0.2s;
-}
-
-.empty-upload-btn:hover {
-  filter: brightness(1.07);
-}
-
-.empty-upload-btn:active {
-  transform: scale(0.95);
+  font-size: 0.9rem;
 }
 
 @media (max-width: 600px) {
