@@ -196,7 +196,7 @@ function buildRow(board, previewEntries) {
   const info = el('div', 'board-info');
   info.append(
     el('div', 'board-name', board.title),
-    el('div', 'board-meta', imageLabel(board.count) + (active ? ' \u00b7 open now' : ''))
+    el('div', 'board-meta', [board.count && imageLabel(board.count), active && 'open now'].filter(Boolean).join(' \u00b7 ') || 'Empty')
   );
 
   const more = el('button', 'board-more');
