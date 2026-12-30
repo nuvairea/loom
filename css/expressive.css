@@ -171,3 +171,59 @@
     font-size: 1.25rem;
   }
 }
+
+@media (max-width: 600px) {
+
+  .board-chip,
+  .board-chip[aria-expanded='true'],
+  .board-title {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .board-chip,
+  .board-chip[aria-expanded='true'] {
+    max-width: calc(100vw - 172px);
+    height: 44px;
+    font-size: 1.5rem;
+  }
+
+  #export-btn,
+  #share-btn,
+  #clear-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .tools {
+    top: calc(max(16px, env(safe-area-inset-top)) + 0px);
+  }
+
+  .count {
+    display: none;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .topbar::after {
+      opacity: 0;
+      animation: top-fade linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 24px;
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) and (min-width: 601px) {
+
+  #export-btn,
+  #share-btn,
+  #clear-btn {
+    background: var(--dock-btn);
+  }
+}
+
+@keyframes top-fade {
+  to {
+    opacity: 1;
+  }
+}
