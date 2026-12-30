@@ -193,19 +193,31 @@ export function createMoodboardItem({
   return ready;
 }
 
+// 10-bump scalloped circle
+const SCALLOP = 'M' + Array.from({ length: 120 }, (_, i) => {
+  const t = (i / 120) * Math.PI * 2;
+  const r = 90 + 7 * Math.cos(10 * t);
+  return `${(r * Math.cos(t)).toFixed(1)} ${(r * Math.sin(t)).toFixed(1)}`;
+}).join('L') + 'Z';
+
 export function updateEmptyMessage(images, onUploadClick) {
   const hasItems = images.length > 0;
   imageCount.innerHTML = `<span class="count-num">${images.length}</span><span class="count-label">image${images.length === 1 ? '' : 's'}</span>`;
+  imageCount.classList.toggle('hidden', !hasItems);
   refreshStorageMeter();
 
   emptyMessage.innerHTML = `
-    <span class="material-symbols-outlined empty-icon">gallery_thumbnail</span>
-    <span class="empty-title">Your weave is empty</span>
-    <span class="empty-sub">Paste a URL or upload an image to get started</span>
-    <button class="empty-upload-btn" type="button">Upload image</button>
+    <button class="empty-blob" type="button" aria-label="Upload your first image">
+      <svg viewBox="-100 -100 200 200" aria-hidden="true">
+        <path class="blob-shape" d="${SCALLOP}" />
+        <path class="blob-plus" d="M-22 0H22M0-22V22" />
+      </svg>
+    </button>
+    <span class="empty-title">Start weaving</span>
+    <span class="empty-sub">Add your first image.</span>
   `;
 
-  const uploadBtn = emptyMessage.querySelector('.empty-upload-btn');
+  const uploadBtn = emptyMessage.querySelector('.empty-blob');
   const uploadAction = typeof onUploadClick === 'function'
     ? onUploadClick
     : () => document.getElementById('upload-btn')?.click();
