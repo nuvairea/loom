@@ -9,8 +9,9 @@
   --on-dock-btn: #d9cbff;
   --cta: #e8f56a;
   --on-cta: #1c1245;
-  --clear-bg: #ffaa98;
-  --on-clear: #4a150d;
+  --clear-bg: var(--secondary-container);
+  --on-clear: var(--on-secondary-container);
+  --hero: #6b4fd8;
   --chip-active: #6b4fd8;
   --on-chip-active: #ffffff;
   --focus: #6b4fd8;
@@ -32,42 +33,41 @@
   --delete-text: #b3261e;
   --shadow: rgba(75, 46, 131, 0.28);
   --tile-shadow: rgba(75, 46, 131, 0.14);
-  --overlay-bg: rgba(0, 0, 0, 0.3);
+  --overlay-bg: rgba(226, 224, 249, 0.75);
   --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1d1b20;
-    --surface-high: #2b2930;
-    --dock-bg: #0f0e11;
-    --dock-text: #e6e1ea;
-    --dock-hint: #a8a3b0;
-    --dock-divider: #36343b;
-    --dock-btn: #2b2930;
-    --on-dock-btn: #e6e1ea;
-    --clear-bg: #ffb4a2;
-    --chip-active: #cfbcff;
-    --on-chip-active: #2b1760;
+    --bg: #131215;
+    --surface-high: #212025;
+    --dock-bg: #29282e;
+    --dock-text: #e8e6eb;
+    --dock-hint: #a9a7ae;
+    --dock-divider: #3a3940;
+    --dock-btn: #3a3940;
+    --on-dock-btn: #e8e6eb;
+    --chip-active: #6b4fd8;
+    --on-chip-active: #ffffff;
     --focus: #cfbcff;
-    --on-surface: #e6e1ea;
-    --on-surface-variant: #cac4d0cc;
+    --on-surface: #e8e6eb;
+    --on-surface-variant: #b4b2b9;
     --accent-text: #cfbcff;
     --primary: #cfbcff;
     --on-primary: #2b1760;
-    --primary-container: #cfbcff;
-    --on-primary-container: #2b1760;
-    --secondary-container: #3a373f;
-    --on-secondary-container: #e6e1ea;
+    --primary-container: #6b4fd8;
+    --on-primary-container: #ffffff;
+    --secondary-container: #29282e;
+    --on-secondary-container: #e8e6eb;
     --error-container: #601410;
     --on-error-container: #ffdad6;
-    --divider: #49454f;
-    --chip-bg: #36343b;
-    --row-hover: #36343b;
-    --menu-bg: #2f2c34;
+    --divider: #3a3940;
+    --chip-bg: #29282e;
+    --row-hover: #34333a;
+    --menu-bg: #29282e;
     --delete-text: #ffb4ab;
     --shadow: rgba(0, 0, 0, 0.55);
     --tile-shadow: rgba(0, 0, 0, 0.5);
-    --overlay-bg: rgba(255, 255, 255, 0.03);
+    --overlay-bg: rgba(0, 0, 0, 0.65);
   }
 }
