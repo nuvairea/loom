@@ -6,6 +6,10 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+html {
+  scrollbar-width: none;
+}
+
 body {
   background: var(--bg);
   display: flex;
