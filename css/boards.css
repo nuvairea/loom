@@ -188,7 +188,7 @@
 
 @media (max-width: 600px) {
   .board-scrim {
-    background: rgba(0, 0, 0, 0.55);
+    background: var(--overlay-bg);
   }
 
   .board-panel {
@@ -200,6 +200,7 @@
     max-height: 80vh;
     padding: 12px 12px max(28px, env(safe-area-inset-bottom));
     border-radius: 28px 28px 0 0;
+    box-shadow: 0 -8px 32px var(--shadow);
     animation: sheetIn 0.35s var(--spring);
   }
 
