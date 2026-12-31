@@ -70,7 +70,25 @@
   }
 
   #add-btn {
+    flex: none;
+    width: 64px;
     height: 64px;
+    padding: 0;
+    --r: 22px;
+    box-shadow: 0 8px 24px var(--shadow);
+  }
+
+  #add-btn:active {
+    --r: 32px;
+  }
+
+  #add-btn .material-symbols-outlined {
+    display: block;
+    font-size: 28px;
+  }
+
+  #add-btn .add-label {
+    display: none;
   }
 
   #image-url:placeholder-shown~#add-btn {
@@ -142,24 +160,6 @@
     max-width: 100%;
     min-width: 0;
     height: 52px;
-    padding: 0;
-    gap: 10px;
-    background: none;
-    color: var(--on-surface);
-    font-size: 2rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-  }
-
-  .board-chip .material-symbols-outlined {
-    flex: none;
-    width: 32px;
-    height: 32px;
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    font-size: 22px;
-    background: var(--secondary-container);
   }
 
   .count {
@@ -183,9 +183,8 @@
 
   .board-chip,
   .board-chip[aria-expanded='true'] {
-    max-width: calc(100vw - 172px);
+    max-width: calc(100vw - 180px);
     height: 44px;
-    font-size: 1.5rem;
   }
 
   #export-btn,
