@@ -81,6 +81,10 @@
   color: var(--on-cta);
 }
 
+#add-btn .material-symbols-outlined {
+  display: none;
+}
+
 @media (max-width: 600px) {
   .input-wrapper {
     display: block;
@@ -124,7 +128,7 @@
   .tools {
     position: fixed;
     top: calc(max(16px, env(safe-area-inset-top)) + 44px);
-    right: 16px;
+    right: 20px;
     z-index: 50;
     gap: 2px;
   }
